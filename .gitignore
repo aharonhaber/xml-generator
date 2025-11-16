@@ -1,0 +1,41 @@
+# --- Python basics ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual environment ---
+venv/
+.env/
+.venv/
+
+# --- IDE / Editor files ---
+.vscode/
+.idea/
+
+# --- Packaging / Build ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Tests ---
+.coverage
+htmlcov/
+.cache/
+.pytest_cache/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Logs ---
+*.log
+
+# --- Local environment files ---
+.env.local
+.env.*.local
+*.sqlite3
+
+# --- OS noise ---
+.DS_Store
+Thumbs.db
